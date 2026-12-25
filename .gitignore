@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ai_tool_calling_agent/
+__pycache__/
+*.pyc
+
+# Environment variables & local secrets
+.env
+
+# Generated digests & caches
+*.cache
+.huggingface/
